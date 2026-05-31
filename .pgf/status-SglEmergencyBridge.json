@@ -1,0 +1,30 @@
+{
+  "project": "SglEmergencyBridge",
+  "version": "0.3",
+  "phase": "complete",
+  "summary": { "done": 14, "total": 14 },
+  "nodes": {
+    "models": "done",
+    "cap": "done",
+    "normalizer": "done",
+    "inference": "done",
+    "quantity": "done",
+    "calibration": "done",
+    "governance": "done",
+    "drafter": "done",
+    "approval": "done",
+    "sicp": "done",
+    "audit": "done",
+    "pipeline": "done",
+    "package": "done",
+    "tests": "done"
+  },
+  "verification": {
+    "pytest": "55 passed",
+    "acceptance_criteria": "passed",
+    "code_quality": "passed",
+    "architecture": "passed"
+  },
+  "review_iterations": 0,
+  "unresolved_issues": []
+}
